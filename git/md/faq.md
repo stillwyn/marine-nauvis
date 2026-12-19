@@ -1,5 +1,18 @@
 ## FAQ
 
+### Language Support
+
+This mod supports:
+
+```
+English
+Czech (Auto-translated)
+German (Auto-translated)
+French (Auto-translated)
+Italian (Auto-translated)
+Russian (Auto-translated)
+```
+
 ### Enemy Sprites
 
 The units used are just retextured Gleba/Nauvis units, as I have no artistic ability, therefore expect a lot of similarity (at least until the mid game). If anyone would like to offer some art for new enemies, I would be happy to talk. I have a few ideas in mind :D
