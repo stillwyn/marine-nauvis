@@ -1,5 +1,6 @@
 *.xbs
 *.xcf
 *.pur
+*.zip
 .vscode/
 ref/
