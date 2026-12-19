@@ -1,0 +1,45 @@
+name: Bug Report
+description: File a bug report
+title: "[Bug]: "
+labels: [bug, triage]
+body:
+  - type: textarea
+    id: bug-description
+    attributes:
+      label: Explain the bug
+      description: And what you expected to happen.
+      placeholder: I expected X to happen, but instead Y happened.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce the bug
+      description: And what you were generally doing when it happened.
+      placeholder: By doing X when Y happened.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: If applicable, add screenshots to help explain your problem.
+  - type: input
+    id: mod-version
+    attributes:
+      label: Mod Version
+      description: What version of the mod did the bug occur with?
+      placeholder: "Example: 1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: factorio-version
+    attributes:
+      label: Factorio Version
+      description: What version of Factorio did the bug occur with?
+      placeholder: "Example: 2.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Additional context you think might help, like the factorio log file.

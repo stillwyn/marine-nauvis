@@ -1,0 +1,5 @@
+*.xbs
+*.xcf
+*.pur
+.vscode/
+ref/

@@ -1,0 +1,5 @@
+require("scripts.on-init")
+require("scripts.on-load")
+require("scripts.on-configuration-changed")
+require("scripts.on-chunk-generated")
+require("scripts.aquatic-damage-tile")

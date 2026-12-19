@@ -1,0 +1,18 @@
+{
+  "name": "marine-nauvis",
+  "version": "1.0.0",
+  "title": "Marine Nauvis",
+  "author": "Silence, Stillwyn Mods",
+  "contact": "https://github.com/stillwyn",
+  "homepage": "https://github.com/stillwyn/marine-nauvis",
+  "factorio_version": "2.1",
+  "description": "An aquatic mod for Nauvis designed for island/ocean focused worlds that naturally lack land, and by extension, Biters.\n\nThis mod adds Aqua-units based on Gleba pentapods to Nauvis that nest on water.\n\nIt also adds things like ocean platforms, island generation presets, and a few intriguing enemies that will make you play a little bit differently.",
+  "dependencies": [
+    "base >= 2.1",
+    "space-age >= 2.1",
+    "+ cargo-ships >= 2.1.9",
+    "+ dredgeworks >= 1.0.0",
+    "+ aai-vehicles-ironclad >= 0.8.0",
+    "? lex-aircraft >= 1.4.0"
+  ]
+}

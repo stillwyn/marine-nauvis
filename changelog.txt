@@ -1,0 +1,1 @@
+v1.0.0 github release, 19/12/26 (DD:MM:YY)
